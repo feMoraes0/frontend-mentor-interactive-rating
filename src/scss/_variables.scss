@@ -1,18 +1,22 @@
 /**
  * COLORS
  */
-$white: #FFFFFF;
+$white: #ffffff;
 $black: #000000;
 $grey-950: #131518;
-$grey-900: #262E38;
-$grey-500: #969FAD;
-$orange-500: #FC7614;
-$gradient-1: linear-gradient(90deg,rgba(35, 42, 52, 1) 0%, rgba(24, 30, 39, 1) 100%);
+$grey-900: #262e38;
+$grey-500: #969fad;
+$orange-500: #fc7614;
+$gradient-1: linear-gradient(
+  90deg,
+  rgba(35, 42, 52, 1) 0%,
+  rgba(24, 30, 39, 1) 100%
+);
 
 /**
  * FONT
  */
-$font-family: "Overpass", sans-serif;
+$font-family: 'Overpass', sans-serif;
 $font-bold: 700;
 $font-regular: 400;
 $font-semi-bold: 600;
@@ -29,3 +33,8 @@ $space-500: 40px;
 $space-1300: 104px;
 $space-1700: 136px;
 
+/**
+ * BREAKPOINTS
+ */
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 1440px;
