@@ -14,6 +14,7 @@
   <button
     :class="{ 'is-pressed': isPressed }"
     :aria-pressed="isPressed"
+    :type="type"
     class="text-preset-3"
   >
     <slot />
@@ -23,8 +24,8 @@
 <style lang="scss" scoped>
   button {
     border-radius: 100%;
-    width: 51px;
-    height: 51px;
+    width: 42px;
+    height: 42px;
     border: none;
     background-color: $grey-900;
     cursor: pointer;
