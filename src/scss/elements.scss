@@ -1,0 +1,21 @@
+@use './variables' as variables;
+
+.app-button {
+  background-color: variables.$orange-500;
+  border: none;
+  border-radius: 22.5px;
+  padding: 12.5px;
+  width: 100%;
+  cursor: pointer;
+  text-transform: uppercase;
+
+  &:hover {
+    background-color: variables.$white;
+  }
+}
+
+.card-wrapper {
+  background: variables.$gradient-1;
+  padding: 28.5px variables.$space-300;
+  border-radius: 30px;
+}

@@ -7,11 +7,7 @@ $grey-950: #131518;
 $grey-900: #262e38;
 $grey-500: #969fad;
 $orange-500: #fc7614;
-$gradient-1: linear-gradient(
-  90deg,
-  rgba(35, 42, 52, 1) 0%,
-  rgba(24, 30, 39, 1) 100%
-);
+$gradient-1: radial-gradient(circle at top, #232a34, #181e27);
 
 /**
  * FONT
